@@ -2,7 +2,7 @@ let img;
 let canvas;
 
 function preload() {
-    img = loadImage('dog_cat');
+    img = loadImage('dog-cat.jpg');
 }
 
 function setup() {
