@@ -1,5 +1,5 @@
 
-# Identifocador de Objetos
+# Identificador de Objetos
 
 App Web para detecção de objetos, criado para fins educativos.
 
